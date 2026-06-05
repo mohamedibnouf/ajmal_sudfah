@@ -42,6 +42,9 @@ export const viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL(
+    process.env.NEXT_PUBLIC_SITE_URL ?? "https://ajmal-sudfah.vercel.app"
+  ),
   title: `${SITE.nameAr} | ${SITE.nameEn} — Luxury Café & Lounge`,
   description: SITE.description,
   keywords: [
